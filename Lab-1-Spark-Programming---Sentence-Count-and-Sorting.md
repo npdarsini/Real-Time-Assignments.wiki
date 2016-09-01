@@ -6,7 +6,9 @@ A sample input has been provided in the form of text file where there are repeti
 
 Output:
 
+![](https://github.com/npdarsini/Images/blob/master/Images/Sentence%20COunt.png)
 ![](https://github.com/npdarsini/Images/blob/master/Images/OP1.png)
+![](https://github.com/npdarsini/Images/blob/master/Images/OP2.png)
 
 
 
