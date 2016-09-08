@@ -40,4 +40,4 @@ Output:
 
 ![](https://github.com/npdarsini/Real-Time-Assignments/blob/master/Documentation/Lab%202/Snapshots/Output%20file3.png)
 
-https://github.com/npdarsini/Real-Time-Assignments/blob/master/Documentation/Lab%202/Snapshots/display.png
+![](https://github.com/npdarsini/Real-Time-Assignments/blob/master/Documentation/Lab%202/Snapshots/display.png)
