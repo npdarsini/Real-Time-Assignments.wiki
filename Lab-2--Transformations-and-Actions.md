@@ -30,6 +30,11 @@ foreach() Actions:
 
 Using foreach(), i have displayed the 50 numbers to the console.
 
+Map Reduce Paradigm:
+
+![](https://github.com/npdarsini/Real-Time-Assignments/blob/master/Documentation/Lab%202/Snapshots/MapReduceImage.png)
+
+
 Output:
 
 ![](https://github.com/npdarsini/Real-Time-Assignments/blob/master/Documentation/Lab%202/Snapshots/Code%20Execution.png)
